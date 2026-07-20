@@ -1,0 +1,157 @@
+/* Global/Desktop View */
+
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #EBEBEB;
+}
+
+
+.container {
+    min-height: 500px;
+    max-width: 1024px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: 140px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.header-container {
+    background-color: rgba(0, 0, 0, 0.871);
+    min-height: 100px;
+    color: white;
+    position: fixed;
+    width: 100%;
+}
+
+header {
+    width: 1024px;
+    min-height: 100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.highlight {
+    font-weight: bold;
+}
+
+nav a {
+    margin-right: 8px;
+}
+    
+.mybutton {
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 11px 25px;
+}
+
+.col {
+    width: 30%;
+    margin-bottom: 40px;
+    background-color: rgb(20, 152, 75);
+}
+
+.col p {
+    color: white;
+    font-size: 0.875rem;
+    padding: 20px 25px;
+    line-height: 1.25rem;
+}
+
+.hide-desktop-only {
+    display: none;
+}
+
+.col img {
+    width: 100%;
+    height: auto;
+}
+
+.col p::first-line {
+    font-weight: bold;
+}
+
+.mob-wrapper {
+    display: none;    
+}
+
+
+/* Tablet View */
+@media (max-width: 768px) {
+
+    .col {
+        width: 45%;
+    }
+
+    .hide-desktop-only {
+        display: block;
+    }
+
+    .header-container {
+        display: flex;
+        position: relative; 
+    }
+
+    .container {
+        padding-top: 40px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    .logo {
+        padding: 40px 10px;
+    }
+
+    .mybutton {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .mob-wrapper {
+        display: block;
+        padding-right: 30px;
+    }
+    
+    .mob-nav {
+        display: none;
+        position: absolute;
+        padding-top: 10px;
+    }
+
+    .navbutton {
+        display: block;
+        background-color:  rgb(20, 152, 75);
+        padding: 15px 30px;
+        margin-left: -70px;
+        text-align: center;
+    }
+
+}
+
+/* Mobile View */
+@media (max-width: 400px) {
+
+    .col {
+        width: 100%;
+    }
+
+    .hide-mobile-only {
+        display: none;
+    }
+
+
+}
